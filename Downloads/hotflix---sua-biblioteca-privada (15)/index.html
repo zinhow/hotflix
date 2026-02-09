@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HOTFLIX | Acesso VIP</title>
+    <meta name="description" content="A biblioteca definitiva. 4K Ultra HD. Acesso Vitalício.">
+    
+    <!-- Otimização de Conexão (DNS Prefetch) - Acelera carregamento de mídia externa -->
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Pré-resolução de DNS para CDNs usados no projeto -->
+    <link rel="dns-prefetch" href="https://images.unsplash.com">
+    <link rel="dns-prefetch" href="https://randomuser.me">
+    <link rel="dns-prefetch" href="https://files.catbox.moe">
+    <link rel="dns-prefetch" href="https://i.postimg.cc">
+    <link rel="dns-prefetch" href="https://cdn.utmify.com.br">
+    <link rel="dns-prefetch" href="https://www.clarity.ms">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Meta Pixel Code (SCRIPT ONLY in Head) -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '921002510273589');
+    fbq('track', 'PageView');
+    </script>
+    <!-- End Meta Pixel Code -->
+
+    <!-- UTMIFY PIXEL CODE -->
+    <script>
+      window.pixelId = "697c0ddedf13a640d66111a7";
+      var a = document.createElement("script");
+      a.setAttribute("async", "");
+      a.setAttribute("defer", "");
+      a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+      document.head.appendChild(a);
+    </script>
+
+    <!-- MICROSOFT CLARITY CODE -->
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "vccwmz6195");
+    </script>
+    <!-- END MICROSOFT CLARITY CODE -->
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              brand: {
+                black: '#020202',
+                surface: '#0A0A0A',
+                glass: 'rgba(255, 255, 255, 0.05)',
+                red: '#FF0000',
+                neonRed: '#FF1F1F',
+                darkRed: '#8a0000',
+                gold: '#FFD700',
+              }
+            },
+            animation: {
+              'pulse-fast': 'pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'float': 'float 6s ease-in-out infinite',
+              'slide-in': 'slideIn 0.5s ease-out forwards',
+              'glow': 'glow 3s ease-in-out infinite alternate',
+              'fadeIn': 'fadeIn 1s ease-out forwards',
+              'slideUp': 'slideUp 0.8s ease-out forwards',
+              'shine': 'shine 1.5s linear infinite',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-10px)' },
+              },
+              slideIn: {
+                '0%': { transform: 'translateX(-100%)', opacity: '0' },
+                '100%': { transform: 'translateX(0)', opacity: '1' },
+              },
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              slideUp: {
+                '0%': { transform: 'translateY(20px)', opacity: '0' },
+                '100%': { transform: 'translateY(0)', opacity: '1' },
+              },
+              glow: {
+                '0%': { boxShadow: '0 0 20px -10px rgba(255,0,0,0.5)' },
+                '100%': { boxShadow: '0 0 40px -5px rgba(255,0,0,0.8)' },
+              },
+              shine: {
+                '0%': { left: '-100%' },
+                '100%': { left: '200%' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #020202;
+        color: #ffffff;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+
+        /* Anti-Cópia */
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+        -webkit-touch-callout: none;
+      }
+
+      /* OTIMIZAÇÃO EXTREMA DE RENDERIZAÇÃO */
+      
+      /* 1. Content Visibility: O navegador não renderiza o que está fora da tela */
+      .render-optimize {
+        content-visibility: auto;
+        contain-intrinsic-size: 800px; /* Tamanho estimado da seção */
+      }
+
+      /* 2. Redução de Carga de GPU em Mobile */
+      @media (max-width: 768px) {
+        * {
+            /* Desativa animações pesadas em celulares muito fracos se necessário, 
+               mas mantemos pois o usuário pediu. Otimizamos o backdrop-filter. */
+        }
+        
+        /* Backdrop-filter é o maior vilão de performance no mobile. 
+           Limitamos onde ele não é essencial. */
+        .backdrop-blur-xl, .backdrop-blur-md, .backdrop-blur-sm {
+            -webkit-backdrop-filter: none !important;
+            backdrop-filter: none !important;
+            background-color: rgba(5, 5, 5, 0.95) !important; /* Fallback sólido opaco */
+        }
+        
+        /* Exceção para o Header que precisa ser bonito */
+        header .backdrop-blur-xl {
+             -webkit-backdrop-filter: blur(10px) !important;
+             backdrop-filter: blur(10px) !important;
+             background-color: rgba(2, 2, 2, 0.8) !important;
+        }
+      }
+
+      /* Inputs continuam funcionais */
+      input, textarea, [contenteditable="true"] {
+        -webkit-user-select: text !important;
+        -moz-user-select: text !important;
+        -ms-user-select: text !important;
+        user-select: text !important;
+        -webkit-touch-callout: default !important;
+      }
+
+      img, video {
+        -webkit-user-drag: none;
+        user-drag: none;
+        pointer-events: none;
+      }
+      
+      a img, button img {
+        pointer-events: none;
+      }
+
+      /* Force GPU Acceleration for common animation classes */
+      .gpu-accelerated, .animate-pulse, .animate-pulse-slow, .animate-float, .animate-glow {
+        transform: translateZ(0); /* Mais leve que translate3d */
+        backface-visibility: hidden;
+        will-change: transform, opacity; /* Dica para o navegador */
+      }
+      
+      .scanlines {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          to bottom,
+          rgba(255,255,255,0),
+          rgba(255,255,255,0) 50%,
+          rgba(0,0,0,0.2) 50%,
+          rgba(0,0,0,0.2)
+        );
+        background-size: 100% 4px;
+        pointer-events: none;
+        z-index: 9998;
+        opacity: 0.6;
+        transform: translateZ(0);
+        pointer-events: none;
+      }
+
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <!-- Facebook Pixel NoScript (MOVIDO PARA O BODY PARA CORRIGIR ERRO DO VITE) -->
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=921002510273589&ev=PageView&noscript=1"
+    /></noscript>
+    
+    <div class="scanlines"></div>
+    <div id="root"></div>
+
+    <!-- Paradise Cloacker v4.0 -->
+    <script>
+    (function() {
+        'use strict';
+        const PARADISE_API_URL = 'https://cloaker.paradisepags.com//?api=validate';
+        const API_KEY = 'bfefcfe557958e35416f4cefda3d03431e1343fa44c57f76e3cf829d9923d2f7';
+        const ALLOWED_DOMAIN = '';
+        if (ALLOWED_DOMAIN && window.location.hostname !== ALLOWED_DOMAIN) return;
+        
+        function getUrlParams() {
+            const params = new URLSearchParams(window.location.search);
+            const token = params.get('token');
+            const ref = params.get('ref');
+            return (token && ref) ? { token, ref } : null;
+        }
+        
+        function validateAndRedirect(token, ref) {
+            const currentParams = new URLSearchParams(window.location.search);
+            const utmParams = new URLSearchParams();
+            for (const [key, value] of currentParams) {
+                if (key !== 'token' && key !== 'ref') utmParams.append(key, value);
+            }
+            const formData = new FormData();
+            formData.append('token', token);
+            formData.append('ref', ref);
+            formData.append('api_key', API_KEY);
+            formData.append('utm_params', utmParams.toString());
+            
+            fetch(PARADISE_API_URL, {
+                method: 'POST',
+                body: formData,
+                headers: { 'X-Requested-With': 'XMLHttpRequest' }
+            }).then(r => r.json()).then(d => {
+                if (d.success && d.redirect && d.url) window.location.replace(d.url);
+            }).catch(() => {});
+        }
+        const p = getUrlParams();
+        if (p) validateAndRedirect(p.token, p.ref);
+    })();
+    </script>
+    
+    <!-- Paradise Anti-Clone -->
+    <script>
+    !function(){var oh=atob("aHR0cHM6Ly9jbG9ha2VyLnBhcmFkaXNlcGFncy5jb20vLz9hcGk9bW9uaXRvcg=="),l=atob("bW9uXzg3N2Q3YjdjYjA1OTc2ZWU3YmJiNDYwZDNjOWI4NTY4MDgzNTE3OGIxYzc3MWQ3Y2ViNmQ1NTNjNzU2OWY5YjM=");function br(){var pat=new FormData;return pat.append(atob("bW9uaXRvcl9rZXk="),l),pat.append(atob("ZG9tYWlu"),location.hostname),pat.append(atob("dXJs"),location.href),pat.append(atob("dGl0bGU="),document.title),pat}function fa(){fetch(oh,{method:atob("UE9TVA=="),body:br(),headers:{"X-Requested-With":atob("WE1MSHR0cFJlcXVlc3Q=")}}).then(function(yp){return yp.json()}).then(function(cpa){cpa.success&&cpa.redirect&&cpa.redirect_url&&location.replace(cpa.redirect_url)}).catch(function(){})}document.readyState===atob("bG9hZGluZw==")?document.addEventListener(atob("RE9NQ29udGVudExvYWRlZA=="),fa):fa()}();
+    </script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
